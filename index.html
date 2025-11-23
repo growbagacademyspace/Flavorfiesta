@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlavorFiesta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons for Vanilla JS -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#ea580c', // orange-600
+              secondary: '#fb923c', // orange-400
+              dark: '#1f2937',
+            }
+          }
+        }
+      }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-50 text-gray-900 font-sans antialiased">
+    <div id="app"></div>
+    <script type="module" src="./main.js"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "FlavorFiesta",
+  "description": "A dynamic restaurant application featuring a menu of over 100 items, order tracking, and user authentication.",
+  "requestFramePermissions": []
+}
